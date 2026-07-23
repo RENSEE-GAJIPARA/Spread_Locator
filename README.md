@@ -1,11 +1,13 @@
-<div align="center">
 
-# 📊 Spread Locator
+
+# Spread Locator
 
 ### A Statistical Distribution Analysis Model
 
 *Identifying, fitting, and validating the probability distributions that best describe e-commerce transaction behaviour.*
 
+<div align="center">
+  
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white)](https://jupyter.org/)
 [![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)](https://numpy.org/)
@@ -13,9 +15,6 @@
 [![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)](https://scipy.org/)
 [![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)](https://matplotlib.org/)
 [![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge)](https://seaborn.pydata.org/)
-
-[![Status](https://img.shields.io/badge/Status-Completed-success?style=flat-square)](.)
-[![License](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 
 </div>
 
@@ -51,7 +50,6 @@ Spread-Locator/
 ├── Spread_Locator.ipynb           # Main analysis notebook
 ├── spread_locator_dataset.csv     # E-commerce transaction dataset
 ├── Theory_Doc.pdf                 # Theoretical foundation write-up
-├── PR__3_Spread_Locator.docx      # Formatted project report (Word)
 │
 ├── Images/                        # Generated plots and figures
 │   ├── binomial_fit.png
@@ -122,19 +120,17 @@ The notebook walks through the analysis in the following stages:
 
 | Binomial Fit | Poisson Fit |
 |:---:|:---:|
-| ![Binomial Fit](Images/binomial_fit.png) | ![Poisson Fit](Images/poisson_fit.png) |
+| ![Binomial Fit](binomial_fit.png) | ![Poisson Fit](poisson_fit.png) |
 
 | Log-Normal vs. Power Law | Q-Q Plot |
 |:---:|:---:|
-| ![Log-Normal vs Power Law](Images/lognormal_powerlaw.png) | ![Q-Q Plot](Images/qq_plot.png) |
+| ![Log-Normal vs Power Law](lognormal_powerlaw.png) | ![Q-Q Plot](qq_plot.png) |
 
 | Box-Cox Transformation |
 |:---:|
-| ![Box-Cox](Images/boxcox.png) |
+| ![Box-Cox](boxcox.png) |
 
 </div>
-
-> 💡 *Place the corresponding generated plots inside the `Images/` folder for these to render correctly on GitHub.*
 
 ---
 
@@ -180,16 +176,15 @@ jupyter notebook Spread_Locator.ipynb
 
 ## 👤 Author
 
-**Rensee Gajipara**
-B.Tech in Artificial Intelligence & Data Science
+<div align="center">
+  
+**RENSEE GAJIPARA**
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=Linkedin&logoColor=white)](https://linkedin.com/in/rensee-gajipara/)
 [![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=Gmail&logoColor=white)](mailto:renseegajipara@gmail.com)
 [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=GitHub&logoColor=white)](https://github.com/RENSEE-GAJIPARA)
 
 ---
-
-<div align="center">
 
 *If you found this project insightful, consider giving it a ⭐!*
 
